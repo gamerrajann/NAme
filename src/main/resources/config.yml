@@ -1,0 +1,56 @@
+# Mobhead Plugin Configuration
+# Cooldowns in seconds
+cooldowns:
+  default: 10
+  chickenEgg: 5
+  endermanTeleport: 10
+  spiderCobweb: 20
+  enderGuardianFatigue: 30
+  evokerTotems: 120
+  cowCleanse: 30
+  turtleSlowness: 20
+  piglinBuff: 60
+  zombieVillagerApples: 60
+  witchPoison: 30
+  traderLlamas: 120
+  drownedTrident: 60
+  ghastFireball: 5
+  blazeRods: 60
+  catSummon: 60
+  camelSummon: 120
+  creeperTnt: 10
+  witherSkulls: 10
+  wardenSonic: 10
+  slimeSize: 15
+
+# Slime scaling and attribute multipliers
+slime:
+  enlarge:
+    scaleMultiplier: 1.5
+    moveSpeedMultiplier: 1.25
+    jumpBoostAmplifier: 2
+    entityRangeMultiplier: 1.25
+    blockRangeMultiplier: 1.25
+  shrink:
+    scaleMultiplier: 0.5
+    moveSpeedMultiplier: 0.75
+    jumpBoostAmplifier: -1
+    entityRangeMultiplier: 0.75
+    blockRangeMultiplier: 0.75
+
+# Vex phasing implementation; if true uses Spectator mode temporarily
+vex:
+  useSpectator: true
+  phaseSeconds: 5
+
+# Max ray distance for targeted abilities
+maxRayDistance: 25
+
+# Charged creeper tuning
+chargedCreeper:
+  ensure20HeartsDamage: true
+  extraDamageRadius: 6.0
+
+# Whether to remove placed cobwebs on head removal
+cleanup:
+  removeCobwebsOnHeadRemoval: true

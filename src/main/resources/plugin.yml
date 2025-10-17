@@ -1,0 +1,12 @@
+name: ${name}
+version: ${version}
+main: ${main}
+api-version: "1.21"
+author: Raja
+website: https://example.com
+prefix: Mobhead
+load: POSTWORLD
+description: Mob Abilities plugin with custom heads and abilities.
+
+commands: {}
+permissions: {}
